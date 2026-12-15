@@ -1,0 +1,12 @@
+<resources>
+    <dimen name="widget_vertical_padding">6dp</dimen>
+    <dimen name="widget_header_height">52dp</dimen>
+    <dimen name="widget_touch_size">48dp</dimen>
+    <dimen name="widget_row_gap">4dp</dimen>
+    <dimen name="widget_row_vertical_padding">3dp</dimen>
+    <dimen name="widget_footer_top_padding">2dp</dimen>
+    <dimen name="widget_title_size">15sp</dimen>
+    <dimen name="widget_due_size">12sp</dimen>
+    <dimen name="widget_footer_size">11sp</dimen>
+    <dimen name="widget_empty_size">14sp</dimen>
+</resources>

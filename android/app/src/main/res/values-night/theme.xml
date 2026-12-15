@@ -1,0 +1,20 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">#00000000</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <color name="background">#0F1114</color>
+    <color name="surface">#1B1F25</color>
+    <color name="ink">#F2F3F5</color>
+    <color name="muted">#B4BAC3</color>
+    <color name="rule">#333941</color>
+    <color name="accent">#93A9FF</color>
+    <color name="on_accent">#0B1020</color>
+    <color name="overdue">#FF8F7A</color>
+    <color name="press">#3593A9FF</color>
+</resources>

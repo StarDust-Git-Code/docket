@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Docket</string>
+    <string name="widget_description">Open tasks and deadlines. Tap an outlined circle to complete a task.</string>
+    <string name="widget_empty_preview">Open tasks and deadlines</string>
+</resources>

@@ -1,0 +1,10 @@
+{
+  "name": "taskdeck-sdk",
+  "version": "0.1.0",
+  "description": "Scoped client for a self-hosted Taskdeck API",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md"],
+  "scripts": { "build": "tsc -p tsconfig.json", "prepack": "npm run build" }
+}

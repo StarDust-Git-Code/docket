@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_row_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/widget_row_gap" android:minHeight="@dimen/widget_touch_size" android:gravity="center_vertical"
+    android:background="@drawable/widget_ink_row">
+    <LinearLayout android:id="@+id/widget_task" android:orientation="vertical" android:gravity="center_vertical"
+        android:paddingStart="10dp" android:paddingEnd="2dp" android:paddingVertical="@dimen/widget_row_vertical_padding"
+        android:minHeight="@dimen/widget_touch_size" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+        <TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#FFF6EC" android:textSize="@dimen/widget_title_size" android:textStyle="bold"
+            android:includeFontPadding="false"
+            android:ellipsize="end" android:maxLines="1" />
+        <TextView android:id="@+id/widget_due" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#D9C6B8" android:textSize="@dimen/widget_due_size" android:includeFontPadding="false" android:ellipsize="end" android:maxLines="1" />
+    </LinearLayout>
+    <ImageView android:id="@+id/widget_complete" android:layout_width="@dimen/widget_touch_size" android:layout_height="@dimen/widget_touch_size"
+        android:padding="13dp" android:src="@drawable/ic_widget_complete" android:scaleType="centerInside"
+        android:background="@drawable/widget_ink_press" android:contentDescription="Complete task" />
+</LinearLayout>

@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:orientation="vertical" android:background="@drawable/widget_ink"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="8dp"
+    android:paddingVertical="@dimen/widget_vertical_padding">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/widget_header_height" android:gravity="center_vertical">
+        <LinearLayout android:id="@+id/widget_header" android:gravity="center_vertical"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:minWidth="48dp">
+            <TextView android:id="@+id/widget_day" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="serif" android:textSize="35sp" android:includeFontPadding="false"
+                android:textColor="#FFF6EC" android:text="14" />
+            <LinearLayout android:id="@+id/widget_summary" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="8dp" android:orientation="vertical">
+                <TextView android:id="@+id/widget_weekday" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:maxLines="1" android:ellipsize="end" android:textColor="#FFF6EC"
+                    android:textStyle="bold" android:textSize="16sp" android:text="@string/app_name" />
+                <TextView android:id="@+id/widget_count" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:maxLines="1" android:ellipsize="end" android:textColor="#D9C6B8" android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@+id/widget_refresh" android:layout_width="@dimen/widget_touch_size" android:layout_height="@dimen/widget_touch_size"
+            android:layout_marginEnd="4dp" android:padding="12dp" android:background="@drawable/widget_ink_refresh"
+            android:src="@drawable/ic_widget_refresh" android:scaleType="centerInside" android:contentDescription="Refresh agenda" />
+        <ImageView android:id="@+id/widget_add" android:layout_width="@dimen/widget_touch_size" android:layout_height="@dimen/widget_touch_size"
+            android:padding="12dp" android:background="@drawable/widget_ink_add"
+            android:src="@drawable/ic_widget_add" android:scaleType="centerInside" android:contentDescription="Capture a message" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/widget_rows" android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/widget_empty" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="@dimen/widget_touch_size" android:gravity="center_vertical" android:paddingStart="5dp"
+        android:text="@string/widget_empty_preview" android:textColor="#FFF6EC" android:textSize="@dimen/widget_empty_size" android:includeFontPadding="false" android:maxLines="2" />
+    <TextView android:id="@+id/widget_footer" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:textColor="#D9C6B8" android:textSize="@dimen/widget_footer_size" android:includeFontPadding="false"
+        android:paddingTop="@dimen/widget_footer_top_padding" android:ellipsize="end" android:maxLines="1" />
+</LinearLayout>

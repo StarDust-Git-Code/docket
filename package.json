@@ -1,0 +1,13 @@
+{
+  "name": "taskdeck-workspace",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "workspaces": ["api", "sdk"],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run build && node --test api/test/*.test.mjs",
+    "start": "npm start --workspace api",
+    "migrate": "npm run migrate --workspace api"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}
