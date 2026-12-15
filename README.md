@@ -97,6 +97,8 @@ References are [Render Free](https://render.com/docs/free),
 [Neon connection pooling](https://neon.com/docs/connect/connection-pooling)
 and [Gemini structured output](https://ai.google.dev/gemini-api/docs/structured-output).
 
+To check that the API process is up after deployment, open `/healthz` on its HTTPS origin. A successful health response does not verify database access or Android sync.
+
 ## 3. Install the npm SDK in your authorized integration
 
 ```sh
